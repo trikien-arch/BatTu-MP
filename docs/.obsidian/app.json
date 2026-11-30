@@ -1,0 +1,10 @@
+{
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "attachmentFolderPath": "attachments",
+  "showLineNumber": true,
+  "readableLineLength": false,
+  "userIgnoreFilters": [
+    "stylesheets/"
+  ]
+}

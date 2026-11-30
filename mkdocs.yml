@@ -1,0 +1,98 @@
+site_name: "Manh Phái Bát Tự — Kho Nghiên Cứu"
+site_description: "Hệ thống hóa học thuật toàn bộ 4 giáo trình Manh Phái Bát Tự (286-1, 287-02, Quỳ Hoa 60 Bài, Phi Cung) & đối chiếu kho MenhLy/BatTu"
+site_url: "https://trikien-arch.github.io/BatTu-MP/"
+repo_url: "https://github.com/trikien-arch/BatTu-MP"
+repo_name: "trikien-arch/BatTu-MP"
+
+docs_dir: docs
+site_dir: site
+
+hooks:
+  - hooks/obsidian_wikilinks.py
+
+exclude_docs: |
+  .obsidian/**
+
+theme:
+  name: material
+  language: vi
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Chuyển sang giao diện Tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Chuyển sang giao diện Sáng
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang:
+        - vi
+        - en
+      separator: '[\s\-,:!=\[\]()"/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+  - tags
+  - callouts
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.superfences
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Trang Chủ: index.md
+  - Lộ Trình (00): 00_Tong_Quan_Va_Lo_Trinh_Hoc_Tap_Toan_Thu_Muc.md
+  - "Bộ 1: Độc Tượng":
+      - "01A · Rà Soát 286-1 & Kho BatTu": 01A_Bao_Cao_Ra_Soat_Va_Doi_Chieu_2_Ban_So_Trung.md
+      - "01B · 37 Chương Sơ–Trung (286-1)": 01B_He_Thong_Hoa_Hoc_Thuat_37_Chuong_286-1_So_Trung.md
+      - "02 · 12 Chương Cao Cấp (287-02)": 02_He_Thong_Hoa_287-02_Cao_Cap.md
+  - "Bộ 2: Quỳ Hoa":
+      - "03 · Quỳ Hoa 60 Bài Trung–Cao Cấp": 03_He_Thong_Hoa_Quy_Hoa_60_Bai_Trung_Cao_Cap.md
+      - "04 · Quỳ Hoa Phi Cung Giáo Trình": 04_He_Thong_Hoa_Quy_Hoa_Phi_Cung.md
+  - "12 Chuyên Đề":
+      - chuyen-de/index.md
+      - "01 · Tân–Chủ, Thể–Dụng & 18 Quy Tắc Chế–Dụng": chuyen-de/01-tan-chu-the-dung-tac-cong.md
+      - "02 · Hợp, Xung, Hình, Xuyên Đảo, Phá & Hối": chuyen-de/02-hop-xung-hinh-xuyen-pha-hoi.md
+      - "03 · Lý Luận Mộ Khố Cao Cấp": chuyen-de/03-ly-luan-mo-kho-cao-cap.md
+      - "04 · Thập Thiên Can, Hoạt/Tử Mộc & Hư–Thực": chuyen-de/04-thap-thien-can-va-hu-thuc.md
+      - "05 · 5 Nguyên Tắc Thủ Tượng & Phản Cục": chuyen-de/05-thu-tuong-va-phan-cuc.md
+      - "06 · Lục Thân Quá Tam Quan & Hôn Nhân": chuyen-de/06-luc-than-va-hon-nhan.md
+      - "07 · Quan Vận, Đới Mạo & 5 Kiểu Thủ Tài": chuyen-de/07-quan-van-tai-van-thu-tai.md
+      - "08 · Học Nghiệp, 8 Nhóm Nghề & Lao Ngục": chuyen-de/08-hoc-nghiep-chuc-nghiep-lao-nguc.md
+      - "09 · Thương Bệnh, Tai Nạn & Thọ Nguyên": chuyen-de/09-thuong-benh-tai-nan-tho-nguyen.md
+      - "10 · Đại Vận, Lưu Niên & Ứng Kỳ 4 Trụ Cột": chuyen-de/10-dai-van-luu-nien-ung-ky.md
+      - "11 · Phi Cung Đại Pháp & 12 Thần Tướng": chuyen-de/11-phi-cung-dai-phap-chu-to.md
+      - "12 · Bát Quái Phong Thủy & Từ Điển Chuẩn": chuyen-de/12-bat-quai-phong-thuy-tu-dien.md
+  - Ma Trận (05): 05_Ma_Tran_Tra_Cuu_Chuyen_De_Lien_Tai_Lieu.md
+  - Thư Viện Tài Liệu: tai-lieu.md
+  - Tổng Hợp Tags: tags.md

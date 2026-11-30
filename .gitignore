@@ -1,0 +1,17 @@
+# MkDocs build output (built automatically by GitHub Actions or build_site.bat)
+site/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Obsidian personal UI state (keep shared vault config, ignore window layout/history)
+docs/.obsidian/workspace.json
+docs/.obsidian/workspace-mobile.json
+docs/.obsidian/cache
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
